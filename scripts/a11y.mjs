@@ -1,6 +1,5 @@
 // 접근성 점검: out/ 정적 사이트를 띄운 뒤 axe-core(WCAG 2.1 AA)로 검사하고, 360px 화면에서 가로 넘침도 본다.
 // 사용: npm run build && npm run a11y   (Playwright 크롬 필요)
-import { existsSync } from "node:fs";
 import { createServer } from "node:http";
 import { readFile, stat } from "node:fs/promises";
 import { createRequire } from "node:module";
@@ -25,7 +24,7 @@ const server = createServer(async (req, res) => {
 const base = `http://localhost:${server.address().port}`;
 
 
-const pages = ["/ko/", "/en/", "/ko/privacy/", "/en/privacy/"];
+const pages = ["/ko/", "/en/", "/ja/", "/es/", "/de/", "/pt-br/", "/id/", "/fr/", "/vi/", "/zh-tw/", "/ko/privacy/", "/de/privacy/", "/zh-tw/privacy/"];
 
 const browser = await chromium.launch();
 let failures = 0;

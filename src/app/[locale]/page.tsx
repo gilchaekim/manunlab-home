@@ -3,7 +3,7 @@ import { ArrowUpRightIcon, BookOpenIcon, CalculatorIcon, MailIcon, MapPinIcon } 
 import { isLocale, site, type Locale } from "@/lib/site";
 import { t } from "@/lib/i18n";
 import { pageMeta } from "@/lib/seo";
-import { apps, webServices, type AppEntry } from "@/lib/catalog";
+import { apps, webHref, webServices, type AppEntry } from "@/lib/catalog";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -92,7 +92,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
             const Icon = webIcons[w.icon];
             return (
               <li key={w.slug}>
-                <a href={`${w.url}/${locale}/`} className="group flex h-full flex-col rounded-3xl border border-border bg-card p-5 shadow-sm transition-shadow hover:shadow-md">
+                <a href={webHref(w, locale)} className="group flex h-full flex-col rounded-3xl border border-border bg-card p-5 shadow-sm transition-shadow hover:shadow-md">
                   <span className="flex items-center justify-between">
                     <span className="flex size-11 items-center justify-center rounded-2xl bg-highlight text-highlight-foreground">
                       <Icon className="size-5" aria-hidden />

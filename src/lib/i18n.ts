@@ -1,6 +1,56 @@
 import type { Locale } from "./site";
 
-const ko = {
+/**
+ * 화면 문구와 개인정보처리방침. 10개 언어 모두 채운다(간체 중국어는 넣지 않음).
+ * 방침의 gaPre + gaLink + gaPost는 한 문장으로 이어진다.
+ */
+type Dict = {
+  title: string;
+  description: string;
+  heroKicker: string;
+  heroTitle: string;
+  heroBody: string;
+  heroApps: string;
+  heroContact: string;
+  navApps: string;
+  navWeb: string;
+  navAbout: string;
+  mainNav: string;
+  language: string;
+  appsTitle: string;
+  appsBody: string;
+  webTitle: string;
+  webBody: string;
+  googlePlay: string;
+  comingSoon: string;
+  aboutTitle: string;
+  aboutBody: string;
+  contactTitle: string;
+  contactBody: string;
+  privacy: string;
+  toggleTheme: string;
+  skip: string;
+  pv: {
+    date: string;
+    intro: string;
+    collectH: string;
+    collect: string[];
+    statsH: string;
+    cf: string;
+    gaPre: string;
+    gaLink: string;
+    gaPost: string;
+    eea: string;
+    cookiesH: string;
+    cookies: string;
+    contactH: string;
+    contact: string;
+    changesH: string;
+    changes: string;
+  };
+};
+
+const ko: Dict = {
   title: "Manun Lab · 생활에 쓰는 작은 앱과 웹",
   description: "Manun Lab은 생활 계산기, 만운, 언제더라 같은 모바일 앱과 블로그·생활 도구·Korea Days 웹 서비스를 만드는 1인 개발 스튜디오입니다.",
   heroKicker: "1인 개발 스튜디오",
@@ -11,26 +61,45 @@ const ko = {
   navApps: "앱",
   navWeb: "웹 서비스",
   navAbout: "소개",
+  mainNav: "주 메뉴",
+  language: "언어",
   appsTitle: "앱",
   appsBody: "지금은 Android 앱으로 내고 있어요.",
   webTitle: "웹 서비스",
   webBody: "설치 없이 브라우저에서 쓰는 서비스입니다.",
   googlePlay: "Google Play에서 받기",
   comingSoon: "준비 중",
-  open: "열기",
   aboutTitle: "Manun Lab",
-  aboutBody:
-    "Manun Lab은 혼자 기획하고 만드는 작은 스튜디오입니다. 쓰는 사람의 데이터는 되도록 서버로 보내지 않고 기기 안에 둡니다.",
+  aboutBody: "Manun Lab은 혼자 기획하고 만드는 작은 스튜디오입니다. 쓰는 사람의 데이터는 되도록 서버로 보내지 않고 기기 안에 둡니다.",
   contactTitle: "문의",
   contactBody: "앱 오류, 제휴, 개인정보 관련 문의는 메일로 보내 주세요.",
   privacy: "개인정보처리방침",
   toggleTheme: "다크 모드 전환",
-  langSwitch: "English",
   skip: "본문으로 건너뛰기",
-  footerSites: "사이트",
+  pv: {
+    date: "시행일: 2026년 12월 12일",
+    intro: "Manun Lab 소개 사이트(manunlab.com)는 방문자의 개인정보를 아래와 같이 처리합니다. 각 앱과 블로그·생활 도구·Korea Days는 따로 개인정보처리방침을 둡니다.",
+    collectH: "수집하는 정보",
+    collect: [
+      "이 사이트에는 회원가입이나 입력 양식이 없고, 방문자가 직접 입력하는 개인정보를 받지 않습니다.",
+      "사이트는 Cloudflare에서 호스팅합니다. 접속할 때 IP 주소와 브라우저 정보가 보안과 전송을 위해 Cloudflare에서 처리될 수 있습니다.",
+    ],
+    statsH: "방문 통계",
+    cf: "Cloudflare Web Analytics: 쿠키를 쓰지 않고 페이지별 방문 수 같은 합계만 봅니다.",
+    gaPre: "Google Analytics 4: 본 페이지, 머문 시간, 들어온 경로, 대략적인 지역, 기기와 브라우저 종류를 쿠키(_ga, _ga_*)로 수집합니다. Google 서버(국외 포함)에서 처리되고 최대 14개월 보관합니다. 원하지 않으면 ",
+    gaLink: "Google 애널리틱스 차단 부가기능",
+    gaPost: "을 쓰거나 브라우저에서 쿠키를 거부하면 됩니다.",
+    eea: "유럽 경제 지역, 영국, 스위스 방문자에게는 동의 전까지 통계 쿠키를 저장하지 않습니다.",
+    cookiesH: "쿠키와 저장소",
+    cookies: "통계 쿠키 외에는 쿠키를 쓰지 않습니다. 다크 모드 설정은 브라우저 저장소(localStorage)에 저장됩니다.",
+    contactH: "문의",
+    contact: "개인정보 관련 문의는 아래 메일로 보내 주세요.",
+    changesH: "변경",
+    changes: "이 방침이 바뀌면 이 페이지에 공지합니다.",
+  },
 };
 
-const en: typeof ko = {
+const en: Dict = {
   title: "Manun Lab · Small apps and web tools for everyday life",
   description: "Manun Lab is a one-person studio making mobile apps such as Life Calculator, Manwoon and When Was It, plus the Blog, Everyday Tools and Korea Days websites.",
   heroKicker: "One-person studio",
@@ -41,25 +110,438 @@ const en: typeof ko = {
   navApps: "Apps",
   navWeb: "Web",
   navAbout: "About",
+  mainNav: "Main",
+  language: "Language",
   appsTitle: "Apps",
   appsBody: "Our apps are on Android for now.",
   webTitle: "Web services",
   webBody: "Use them right in your browser, nothing to install.",
   googlePlay: "Get it on Google Play",
   comingSoon: "Coming soon",
-  open: "Open",
   aboutTitle: "Manun Lab",
-  aboutBody:
-    "Manun Lab is a small studio run by one developer. Wherever possible, your data stays on your device instead of our servers.",
+  aboutBody: "Manun Lab is a small studio run by one developer. Wherever possible, your data stays on your device instead of our servers.",
   contactTitle: "Contact",
   contactBody: "For app issues, partnerships or privacy questions, send us an email.",
   privacy: "Privacy Policy",
   toggleTheme: "Toggle dark mode",
-  langSwitch: "한국어",
   skip: "Skip to content",
-  footerSites: "Sites",
+  pv: {
+    date: "Effective: December 12, 2026",
+    intro: "This policy covers the Manun Lab company site (manunlab.com). Each app, as well as the Blog, Everyday Tools and Korea Days, has its own privacy policy.",
+    collectH: "Information we collect",
+    collect: [
+      "This site has no accounts or forms and does not ask you for personal information.",
+      "The site is hosted on Cloudflare. Your IP address and browser details may be processed by Cloudflare for security and delivery.",
+    ],
+    statsH: "Visitor statistics",
+    cf: "Cloudflare Web Analytics: cookie-free, aggregate page counts only.",
+    gaPre: "Google Analytics 4: collects pages viewed, time on page, referrer, approximate location, and device and browser type using cookies (_ga, _ga_*). Data is processed on Google servers (including outside Korea) and kept for up to 14 months. To opt out, install the ",
+    gaLink: "Google Analytics opt-out add-on",
+    gaPost: " or block cookies in your browser.",
+    eea: "Visitors from the EEA, the UK and Switzerland get no analytics cookies until they consent.",
+    cookiesH: "Cookies and storage",
+    cookies: "Apart from analytics cookies we use none. Your dark mode choice is saved in browser storage (localStorage).",
+    contactH: "Contact",
+    contact: "Send privacy questions to the address below.",
+    changesH: "Changes",
+    changes: "We will post any changes to this policy on this page.",
+  },
 };
 
-export function t(locale: Locale) {
-  return locale === "ko" ? ko : en;
+const ja: Dict = {
+  title: "Manun Lab · 暮らしに役立つ小さなアプリとWeb",
+  description: "Manun Labは、Life Calculator、Manwoon、When Was Itなどのモバイルアプリと、ブログ・生活ツール・Korea DaysのWebサービスを作る個人開発スタジオです。",
+  heroKicker: "個人開発スタジオ",
+  heroTitle: "暮らしに役立つ小さなアプリとWebを作っています",
+  heroBody: "計算する、記録する、整理する。その手間を少しだけ軽く。ほとんどのアプリは会員登録なしで、スマホの中だけで動きます。",
+  heroApps: "アプリを見る",
+  heroContact: "お問い合わせ",
+  navApps: "アプリ",
+  navWeb: "Webサービス",
+  navAbout: "紹介",
+  mainNav: "メインメニュー",
+  language: "言語",
+  appsTitle: "アプリ",
+  appsBody: "現在はAndroidアプリとして公開しています。",
+  webTitle: "Webサービス",
+  webBody: "インストール不要、ブラウザですぐに使えます。",
+  googlePlay: "Google Playで入手",
+  comingSoon: "準備中",
+  aboutTitle: "Manun Lab",
+  aboutBody: "Manun Labは、ひとりで企画し開発している小さなスタジオです。使う人のデータはできるだけサーバーに送らず、端末の中に置きます。",
+  contactTitle: "お問い合わせ",
+  contactBody: "アプリの不具合、提携、個人情報に関するお問い合わせはメールでお送りください。",
+  privacy: "プライバシーポリシー",
+  toggleTheme: "ダークモード切り替え",
+  skip: "本文へスキップ",
+  pv: {
+    date: "施行日：2026年12月12日",
+    intro: "このポリシーはManun Lab紹介サイト（manunlab.com）に適用されます。各アプリとブログ・生活ツール・Korea Daysには、それぞれ別のプライバシーポリシーがあります。",
+    collectH: "収集する情報",
+    collect: [
+      "このサイトには会員登録や入力フォームがなく、訪問者が直接入力する個人情報は受け取りません。",
+      "サイトはCloudflareでホスティングしています。アクセス時のIPアドレスやブラウザ情報が、セキュリティと配信のためにCloudflareで処理される場合があります。",
+    ],
+    statsH: "アクセス統計",
+    cf: "Cloudflare Web Analytics：Cookieを使わず、ページごとの訪問数などの合計だけを見ます。",
+    gaPre: "Google Analytics 4：閲覧ページ、滞在時間、参照元、おおよその地域、端末とブラウザの種類をCookie（_ga、_ga_*）で収集します。Googleのサーバー（国外を含む）で処理され、最長14か月保存されます。望まない場合は、",
+    gaLink: "Googleアナリティクス オプトアウト アドオン",
+    gaPost: "を使うか、ブラウザでCookieを拒否してください。",
+    eea: "欧州経済領域、英国、スイスからの訪問者には、同意するまで統計用Cookieを保存しません。",
+    cookiesH: "Cookieとストレージ",
+    cookies: "統計用Cookie以外のCookieは使いません。ダークモードの設定はブラウザのストレージ（localStorage）に保存されます。",
+    contactH: "お問い合わせ",
+    contact: "個人情報に関するお問い合わせは、以下のメールアドレスまでお送りください。",
+    changesH: "変更",
+    changes: "このポリシーを変更する場合は、このページでお知らせします。",
+  },
+};
+
+const es: Dict = {
+  title: "Manun Lab · Pequeñas apps y herramientas web para el día a día",
+  description: "Manun Lab es un estudio de una sola persona que crea apps móviles como Life Calculator, Manwoon y When Was It, además de los sitios Blog, Herramientas y Korea Days.",
+  heroKicker: "Estudio de una persona",
+  heroTitle: "Pequeñas apps y herramientas web para el día a día",
+  heroBody: "Para que calcular, registrar y ordenar cueste un poco menos. La mayoría de nuestras apps funcionan en tu teléfono sin registro.",
+  heroApps: "Ver apps",
+  heroContact: "Contacto",
+  navApps: "Apps",
+  navWeb: "Web",
+  navAbout: "Acerca de",
+  mainNav: "Menú principal",
+  language: "Idioma",
+  appsTitle: "Apps",
+  appsBody: "Por ahora, nuestras apps están en Android.",
+  webTitle: "Servicios web",
+  webBody: "Úsalos directamente en el navegador, sin instalar nada.",
+  googlePlay: "Disponible en Google Play",
+  comingSoon: "Próximamente",
+  aboutTitle: "Manun Lab",
+  aboutBody: "Manun Lab es un pequeño estudio dirigido por un solo desarrollador. Siempre que es posible, tus datos se quedan en tu dispositivo y no en nuestros servidores.",
+  contactTitle: "Contacto",
+  contactBody: "Para errores en las apps, colaboraciones o dudas sobre privacidad, escríbenos por correo.",
+  privacy: "Política de privacidad",
+  toggleTheme: "Cambiar modo oscuro",
+  skip: "Saltar al contenido",
+  pv: {
+    date: "En vigor: 12 de diciembre de 2026",
+    intro: "Esta política se aplica al sitio de Manun Lab (manunlab.com). Cada app, así como el Blog, las Herramientas y Korea Days, tiene su propia política de privacidad.",
+    collectH: "Información que recopilamos",
+    collect: [
+      "Este sitio no tiene cuentas ni formularios y no te pide datos personales.",
+      "El sitio está alojado en Cloudflare. Tu dirección IP y los datos del navegador pueden ser procesados por Cloudflare por seguridad y para la entrega del contenido.",
+    ],
+    statsH: "Estadísticas de visitas",
+    cf: "Cloudflare Web Analytics: sin cookies, solo recuentos totales de páginas.",
+    gaPre: "Google Analytics 4: recopila las páginas vistas, el tiempo en la página, la procedencia, la ubicación aproximada y el tipo de dispositivo y navegador mediante cookies (_ga, _ga_*). Los datos se procesan en servidores de Google (también fuera de Corea) y se conservan hasta 14 meses. Si no lo deseas, instala el ",
+    gaLink: "complemento de inhabilitación de Google Analytics",
+    gaPost: " o bloquea las cookies en tu navegador.",
+    eea: "A los visitantes del EEE, el Reino Unido y Suiza no se les instalan cookies de estadística hasta que dan su consentimiento.",
+    cookiesH: "Cookies y almacenamiento",
+    cookies: "Aparte de las cookies de estadística, no usamos ninguna. Tu preferencia de modo oscuro se guarda en el almacenamiento del navegador (localStorage).",
+    contactH: "Contacto",
+    contact: "Envía tus dudas sobre privacidad a la siguiente dirección.",
+    changesH: "Cambios",
+    changes: "Publicaremos en esta página cualquier cambio de esta política.",
+  },
+};
+
+const de: Dict = {
+  title: "Manun Lab · Kleine Apps und Webtools für den Alltag",
+  description: "Manun Lab ist ein Ein-Personen-Studio, das mobile Apps wie Life Calculator, Manwoon und When Was It sowie die Websites Blog, Alltagstools und Korea Days entwickelt.",
+  heroKicker: "Ein-Personen-Studio",
+  heroTitle: "Kleine Apps und Webtools für den Alltag",
+  heroBody: "Damit Rechnen, Festhalten und Aufräumen etwas weniger mühsam sind. Die meisten unserer Apps laufen ohne Anmeldung direkt auf dem Handy.",
+  heroApps: "Apps ansehen",
+  heroContact: "Kontakt",
+  navApps: "Apps",
+  navWeb: "Web",
+  navAbout: "Über uns",
+  mainNav: "Hauptmenü",
+  language: "Sprache",
+  appsTitle: "Apps",
+  appsBody: "Unsere Apps gibt es derzeit für Android.",
+  webTitle: "Webdienste",
+  webBody: "Direkt im Browser nutzbar, ohne Installation.",
+  googlePlay: "Bei Google Play laden",
+  comingSoon: "Demnächst",
+  aboutTitle: "Manun Lab",
+  aboutBody: "Manun Lab ist ein kleines Studio, das von einem einzelnen Entwickler betrieben wird. Deine Daten bleiben wo immer möglich auf deinem Gerät statt auf unseren Servern.",
+  contactTitle: "Kontakt",
+  contactBody: "Bei App-Fehlern, Kooperationsanfragen oder Fragen zum Datenschutz schreib uns eine E-Mail.",
+  privacy: "Datenschutzerklärung",
+  toggleTheme: "Dunkelmodus umschalten",
+  skip: "Zum Inhalt springen",
+  pv: {
+    date: "Gültig ab: 12. Dezember 2026",
+    intro: "Diese Erklärung gilt für die Website von Manun Lab (manunlab.com). Jede App sowie Blog, Alltagstools und Korea Days haben eine eigene Datenschutzerklärung.",
+    collectH: "Welche Daten wir erheben",
+    collect: [
+      "Diese Website hat keine Konten oder Formulare und fragt keine personenbezogenen Daten ab.",
+      "Die Website wird bei Cloudflare gehostet. Deine IP-Adresse und Browserdaten können von Cloudflare zur Sicherheit und Auslieferung verarbeitet werden.",
+    ],
+    statsH: "Besucherstatistik",
+    cf: "Cloudflare Web Analytics: ohne Cookies, nur zusammengefasste Seitenaufrufe.",
+    gaPre: "Google Analytics 4: erfasst mit Cookies (_ga, _ga_*) aufgerufene Seiten, Verweildauer, Herkunft, ungefähren Standort sowie Geräte- und Browsertyp. Die Daten werden auf Servern von Google (auch außerhalb Koreas) verarbeitet und bis zu 14 Monate gespeichert. Wenn du das nicht möchtest, installiere das ",
+    gaLink: "Browser-Add-on zur Deaktivierung von Google Analytics",
+    gaPost: " oder blockiere Cookies in deinem Browser.",
+    eea: "Besuchern aus dem EWR, dem Vereinigten Königreich und der Schweiz setzen wir erst nach ihrer Einwilligung Statistik-Cookies.",
+    cookiesH: "Cookies und Speicher",
+    cookies: "Außer Statistik-Cookies verwenden wir keine Cookies. Deine Dunkelmodus-Einstellung wird im Browserspeicher (localStorage) abgelegt.",
+    contactH: "Kontakt",
+    contact: "Fragen zum Datenschutz sende bitte an die folgende Adresse.",
+    changesH: "Änderungen",
+    changes: "Änderungen dieser Erklärung veröffentlichen wir auf dieser Seite.",
+  },
+};
+
+const ptBr: Dict = {
+  title: "Manun Lab · Pequenos apps e ferramentas web para o dia a dia",
+  description: "Manun Lab é um estúdio de uma pessoa só que cria apps como Life Calculator, Manwoon e When Was It, além dos sites Blog, Ferramentas e Korea Days.",
+  heroKicker: "Estúdio de uma pessoa",
+  heroTitle: "Pequenos apps e ferramentas web para o dia a dia",
+  heroBody: "Para deixar calcular, registrar e organizar um pouco menos trabalhoso. A maioria dos nossos apps funciona no seu celular, sem cadastro.",
+  heroApps: "Ver apps",
+  heroContact: "Contato",
+  navApps: "Apps",
+  navWeb: "Web",
+  navAbout: "Sobre",
+  mainNav: "Menu principal",
+  language: "Idioma",
+  appsTitle: "Apps",
+  appsBody: "Por enquanto, nossos apps estão no Android.",
+  webTitle: "Serviços web",
+  webBody: "Use direto no navegador, sem instalar nada.",
+  googlePlay: "Baixar no Google Play",
+  comingSoon: "Em breve",
+  aboutTitle: "Manun Lab",
+  aboutBody: "Manun Lab é um pequeno estúdio tocado por um único desenvolvedor. Sempre que possível, seus dados ficam no seu aparelho, e não nos nossos servidores.",
+  contactTitle: "Contato",
+  contactBody: "Para erros nos apps, parcerias ou dúvidas sobre privacidade, mande um e-mail.",
+  privacy: "Política de Privacidade",
+  toggleTheme: "Alternar modo escuro",
+  skip: "Pular para o conteúdo",
+  pv: {
+    date: "Vigente a partir de: 12 de dezembro de 2026",
+    intro: "Esta política vale para o site da Manun Lab (manunlab.com). Cada app, assim como o Blog, as Ferramentas e o Korea Days, tem sua própria política de privacidade.",
+    collectH: "Informações que coletamos",
+    collect: [
+      "Este site não tem contas nem formulários e não pede seus dados pessoais.",
+      "O site é hospedado na Cloudflare. Seu endereço IP e dados do navegador podem ser processados pela Cloudflare para segurança e entrega do conteúdo.",
+    ],
+    statsH: "Estatísticas de visitas",
+    cf: "Cloudflare Web Analytics: sem cookies, apenas contagens totais de páginas.",
+    gaPre: "Google Analytics 4: coleta páginas vistas, tempo na página, origem do acesso, localização aproximada e tipo de aparelho e navegador por meio de cookies (_ga, _ga_*). Os dados são processados em servidores do Google (inclusive fora da Coreia) e guardados por até 14 meses. Se não quiser, instale o ",
+    gaLink: "complemento de desativação do Google Analytics",
+    gaPost: " ou bloqueie cookies no navegador.",
+    eea: "Visitantes do EEE, do Reino Unido e da Suíça não recebem cookies de estatística até darem consentimento.",
+    cookiesH: "Cookies e armazenamento",
+    cookies: "Além dos cookies de estatística, não usamos nenhum. Sua escolha de modo escuro fica salva no armazenamento do navegador (localStorage).",
+    contactH: "Contato",
+    contact: "Envie dúvidas sobre privacidade para o endereço abaixo.",
+    changesH: "Alterações",
+    changes: "Qualquer alteração nesta política será publicada nesta página.",
+  },
+};
+
+const id: Dict = {
+  title: "Manun Lab · Aplikasi kecil dan alat web untuk sehari-hari",
+  description: "Manun Lab adalah studio satu orang yang membuat aplikasi seperti Life Calculator, Manwoon, dan When Was It, serta situs Blog, Alat Harian, dan Korea Days.",
+  heroKicker: "Studio satu orang",
+  heroTitle: "Aplikasi kecil dan alat web untuk sehari-hari",
+  heroBody: "Supaya menghitung, mencatat, dan merapikan jadi sedikit lebih mudah. Sebagian besar aplikasi kami berjalan di ponsel tanpa perlu daftar.",
+  heroApps: "Lihat aplikasi",
+  heroContact: "Kontak",
+  navApps: "Aplikasi",
+  navWeb: "Web",
+  navAbout: "Tentang",
+  mainNav: "Menu utama",
+  language: "Bahasa",
+  appsTitle: "Aplikasi",
+  appsBody: "Saat ini aplikasi kami tersedia untuk Android.",
+  webTitle: "Layanan web",
+  webBody: "Langsung dipakai di browser, tanpa instalasi.",
+  googlePlay: "Dapatkan di Google Play",
+  comingSoon: "Segera hadir",
+  aboutTitle: "Manun Lab",
+  aboutBody: "Manun Lab adalah studio kecil yang dijalankan oleh satu pengembang. Sebisa mungkin, data Anda tetap di perangkat Anda, bukan di server kami.",
+  contactTitle: "Kontak",
+  contactBody: "Untuk masalah aplikasi, kerja sama, atau pertanyaan privasi, kirimkan email kepada kami.",
+  privacy: "Kebijakan Privasi",
+  toggleTheme: "Ganti mode gelap",
+  skip: "Lewati ke konten",
+  pv: {
+    date: "Berlaku sejak: 12 Desember 2026",
+    intro: "Kebijakan ini berlaku untuk situs Manun Lab (manunlab.com). Setiap aplikasi, juga Blog, Alat Harian, dan Korea Days, memiliki kebijakan privasinya sendiri.",
+    collectH: "Informasi yang kami kumpulkan",
+    collect: [
+      "Situs ini tidak memiliki akun atau formulir dan tidak meminta data pribadi Anda.",
+      "Situs ini di-hosting di Cloudflare. Alamat IP dan informasi browser Anda dapat diproses oleh Cloudflare untuk keamanan dan pengiriman konten.",
+    ],
+    statsH: "Statistik pengunjung",
+    cf: "Cloudflare Web Analytics: tanpa cookie, hanya jumlah total kunjungan per halaman.",
+    gaPre: "Google Analytics 4: mengumpulkan halaman yang dilihat, lama kunjungan, sumber rujukan, perkiraan lokasi, serta jenis perangkat dan browser melalui cookie (_ga, _ga_*). Data diproses di server Google (termasuk di luar Korea) dan disimpan hingga 14 bulan. Jika tidak ingin, pasang ",
+    gaLink: "add-on penonaktifan Google Analytics",
+    gaPost: " atau blokir cookie di browser Anda.",
+    eea: "Pengunjung dari EEA, Inggris, dan Swiss tidak diberi cookie statistik sebelum memberikan persetujuan.",
+    cookiesH: "Cookie dan penyimpanan",
+    cookies: "Selain cookie statistik, kami tidak memakai cookie lain. Pilihan mode gelap disimpan di penyimpanan browser (localStorage).",
+    contactH: "Kontak",
+    contact: "Kirim pertanyaan privasi ke alamat di bawah ini.",
+    changesH: "Perubahan",
+    changes: "Setiap perubahan kebijakan ini akan kami umumkan di halaman ini.",
+  },
+};
+
+const fr: Dict = {
+  title: "Manun Lab · Petites applis et outils web pour le quotidien",
+  description: "Manun Lab est un studio d’une seule personne qui crée des applis comme Life Calculator, Manwoon et When Was It, ainsi que les sites Blog, Outils pratiques et Korea Days.",
+  heroKicker: "Studio d’une personne",
+  heroTitle: "Petites applis et outils web pour le quotidien",
+  heroBody: "Pour rendre les calculs, les suivis et le rangement un peu moins pénibles. La plupart de nos applis fonctionnent sur votre téléphone, sans inscription.",
+  heroApps: "Voir les applis",
+  heroContact: "Contact",
+  navApps: "Applis",
+  navWeb: "Web",
+  navAbout: "À propos",
+  mainNav: "Menu principal",
+  language: "Langue",
+  appsTitle: "Applis",
+  appsBody: "Pour l’instant, nos applis sont disponibles sur Android.",
+  webTitle: "Services web",
+  webBody: "À utiliser directement dans le navigateur, sans rien installer.",
+  googlePlay: "Disponible sur Google Play",
+  comingSoon: "Bientôt",
+  aboutTitle: "Manun Lab",
+  aboutBody: "Manun Lab est un petit studio tenu par un seul développeur. Autant que possible, vos données restent sur votre appareil plutôt que sur nos serveurs.",
+  contactTitle: "Contact",
+  contactBody: "Pour un bug dans une appli, un partenariat ou une question de confidentialité, écrivez-nous.",
+  privacy: "Politique de confidentialité",
+  toggleTheme: "Basculer le mode sombre",
+  skip: "Aller au contenu",
+  pv: {
+    date: "En vigueur le 12 décembre 2026",
+    intro: "Cette politique s’applique au site de Manun Lab (manunlab.com). Chaque appli, ainsi que le Blog, les Outils pratiques et Korea Days, a sa propre politique de confidentialité.",
+    collectH: "Informations collectées",
+    collect: [
+      "Ce site n’a ni compte ni formulaire et ne vous demande aucune donnée personnelle.",
+      "Le site est hébergé chez Cloudflare. Votre adresse IP et les informations de votre navigateur peuvent être traitées par Cloudflare pour la sécurité et la diffusion du contenu.",
+    ],
+    statsH: "Statistiques de visite",
+    cf: "Cloudflare Web Analytics : sans cookie, uniquement des totaux de pages vues.",
+    gaPre: "Google Analytics 4 : collecte, au moyen de cookies (_ga, _ga_*), les pages vues, le temps passé, la provenance, la localisation approximative ainsi que le type d’appareil et de navigateur. Les données sont traitées sur les serveurs de Google (y compris hors de Corée) et conservées jusqu’à 14 mois. Pour vous y opposer, installez le ",
+    gaLink: "module de désactivation de Google Analytics",
+    gaPost: " ou bloquez les cookies dans votre navigateur.",
+    eea: "Pour les visiteurs de l’EEE, du Royaume-Uni et de Suisse, aucun cookie de statistiques n’est déposé avant leur consentement.",
+    cookiesH: "Cookies et stockage",
+    cookies: "Hormis les cookies de statistiques, nous n’en utilisons aucun. Votre choix de mode sombre est enregistré dans le stockage du navigateur (localStorage).",
+    contactH: "Contact",
+    contact: "Envoyez vos questions sur la confidentialité à l’adresse ci-dessous.",
+    changesH: "Modifications",
+    changes: "Toute modification de cette politique sera publiée sur cette page.",
+  },
+};
+
+const vi: Dict = {
+  title: "Manun Lab · Ứng dụng nhỏ và công cụ web cho cuộc sống hằng ngày",
+  description: "Manun Lab là studio một người, làm các ứng dụng như Life Calculator, Manwoon, When Was It và các trang web Blog, Công cụ tiện ích, Korea Days.",
+  heroKicker: "Studio một người",
+  heroTitle: "Ứng dụng nhỏ và công cụ web cho cuộc sống hằng ngày",
+  heroBody: "Để việc tính toán, ghi chép và sắp xếp bớt phiền hơn một chút. Phần lớn ứng dụng của chúng tôi chạy ngay trên điện thoại, không cần đăng ký.",
+  heroApps: "Xem ứng dụng",
+  heroContact: "Liên hệ",
+  navApps: "Ứng dụng",
+  navWeb: "Web",
+  navAbout: "Giới thiệu",
+  mainNav: "Menu chính",
+  language: "Ngôn ngữ",
+  appsTitle: "Ứng dụng",
+  appsBody: "Hiện các ứng dụng của chúng tôi có trên Android.",
+  webTitle: "Dịch vụ web",
+  webBody: "Dùng ngay trên trình duyệt, không cần cài đặt.",
+  googlePlay: "Tải trên Google Play",
+  comingSoon: "Sắp ra mắt",
+  aboutTitle: "Manun Lab",
+  aboutBody: "Manun Lab là một studio nhỏ do một lập trình viên điều hành. Khi có thể, dữ liệu của bạn được giữ trên thiết bị thay vì máy chủ của chúng tôi.",
+  contactTitle: "Liên hệ",
+  contactBody: "Lỗi ứng dụng, hợp tác hay câu hỏi về quyền riêng tư, vui lòng gửi email cho chúng tôi.",
+  privacy: "Chính sách quyền riêng tư",
+  toggleTheme: "Bật/tắt chế độ tối",
+  skip: "Chuyển đến nội dung",
+  pv: {
+    date: "Có hiệu lực từ: 12/12/2026",
+    intro: "Chính sách này áp dụng cho trang giới thiệu Manun Lab (manunlab.com). Mỗi ứng dụng, cũng như Blog, Công cụ tiện ích và Korea Days, đều có chính sách quyền riêng tư riêng.",
+    collectH: "Thông tin chúng tôi thu thập",
+    collect: [
+      "Trang này không có tài khoản hay biểu mẫu và không yêu cầu bạn cung cấp thông tin cá nhân.",
+      "Trang được lưu trữ trên Cloudflare. Địa chỉ IP và thông tin trình duyệt của bạn có thể được Cloudflare xử lý vì mục đích bảo mật và truyền tải.",
+    ],
+    statsH: "Thống kê truy cập",
+    cf: "Cloudflare Web Analytics: không dùng cookie, chỉ xem tổng lượt xem theo trang.",
+    gaPre: "Google Analytics 4: thu thập trang đã xem, thời gian xem, nguồn truy cập, khu vực gần đúng, loại thiết bị và trình duyệt bằng cookie (_ga, _ga_*). Dữ liệu được xử lý trên máy chủ của Google (kể cả ngoài Hàn Quốc) và lưu tối đa 14 tháng. Nếu không muốn, hãy cài ",
+    gaLink: "tiện ích chặn Google Analytics",
+    gaPost: " hoặc chặn cookie trong trình duyệt.",
+    eea: "Khách truy cập từ EEA, Vương quốc Anh và Thụy Sĩ sẽ không bị lưu cookie thống kê cho đến khi đồng ý.",
+    cookiesH: "Cookie và bộ nhớ",
+    cookies: "Ngoài cookie thống kê, chúng tôi không dùng cookie nào khác. Lựa chọn chế độ tối được lưu trong bộ nhớ trình duyệt (localStorage).",
+    contactH: "Liên hệ",
+    contact: "Vui lòng gửi câu hỏi về quyền riêng tư đến địa chỉ dưới đây.",
+    changesH: "Thay đổi",
+    changes: "Mọi thay đổi của chính sách này sẽ được thông báo trên trang này.",
+  },
+};
+
+const zhTw: Dict = {
+  title: "Manun Lab · 生活用得到的小 App 與網頁工具",
+  description: "Manun Lab 是一人開發工作室，製作 Life Calculator、萬運 Manwoon、When Was It 等手機 App，以及部落格、生活工具、Korea Days 網站。",
+  heroKicker: "一人開發工作室",
+  heroTitle: "打造生活用得到的小 App 與網頁工具",
+  heroBody: "讓計算、記錄、整理少一點麻煩。大部分 App 免註冊，直接在手機上運作。",
+  heroApps: "查看 App",
+  heroContact: "聯絡我們",
+  navApps: "App",
+  navWeb: "網頁服務",
+  navAbout: "關於",
+  mainNav: "主選單",
+  language: "語言",
+  appsTitle: "App",
+  appsBody: "目前以 Android App 推出。",
+  webTitle: "網頁服務",
+  webBody: "免安裝，在瀏覽器直接使用。",
+  googlePlay: "在 Google Play 下載",
+  comingSoon: "即將推出",
+  aboutTitle: "Manun Lab",
+  aboutBody: "Manun Lab 是由一位開發者獨自規劃與製作的小工作室。只要做得到，使用者的資料就留在裝置裡，不傳到伺服器。",
+  contactTitle: "聯絡我們",
+  contactBody: "App 問題、合作或個人資料相關問題，請寄電子郵件給我們。",
+  privacy: "隱私權政策",
+  toggleTheme: "切換深色模式",
+  skip: "跳到主要內容",
+  pv: {
+    date: "生效日期：2026 年 12 月 12 日",
+    intro: "本政策適用於 Manun Lab 介紹網站（manunlab.com）。各 App 以及部落格、生活工具、Korea Days 另有各自的隱私權政策。",
+    collectH: "我們蒐集的資訊",
+    collect: [
+      "本網站沒有會員註冊或填寫表單，不會要求訪客提供個人資料。",
+      "網站託管於 Cloudflare。連線時的 IP 位址與瀏覽器資訊，可能為了安全與傳輸而由 Cloudflare 處理。",
+    ],
+    statsH: "造訪統計",
+    cf: "Cloudflare Web Analytics：不使用 Cookie，只看各頁造訪次數等總計。",
+    gaPre: "Google Analytics 4：透過 Cookie（_ga、_ga_*）蒐集瀏覽的頁面、停留時間、來源、大致地區、裝置與瀏覽器類型。資料在 Google 伺服器（包含韓國境外）處理，最長保存 14 個月。如不希望被蒐集，可安裝",
+    gaLink: "Google Analytics 停用瀏覽器外掛程式",
+    gaPost: "，或在瀏覽器中拒絕 Cookie。",
+    eea: "來自歐洲經濟區、英國與瑞士的訪客，在同意之前不會儲存統計 Cookie。",
+    cookiesH: "Cookie 與儲存空間",
+    cookies: "除了統計 Cookie 之外不使用其他 Cookie。深色模式設定儲存在瀏覽器儲存空間（localStorage）。",
+    contactH: "聯絡我們",
+    contact: "個人資料相關問題，請寄到以下電子郵件地址。",
+    changesH: "變更",
+    changes: "本政策如有變更，將在此頁公告。",
+  },
+};
+
+const dict: Record<Locale, Dict> = { ko, en, ja, es, de, "pt-br": ptBr, id, fr, vi, "zh-tw": zhTw };
+
+export function t(locale: Locale): Dict {
+  return dict[locale];
 }
