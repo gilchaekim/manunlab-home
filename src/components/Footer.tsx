@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { site, type Locale } from "@/lib/site";
 import { t } from "@/lib/i18n";
-import { webServices } from "@/lib/catalog";
+import { webHref, webServices } from "@/lib/catalog";
 import { Logo } from "./Logo";
 
 export function Footer({ locale }: { locale: Locale }) {
@@ -16,7 +16,7 @@ export function Footer({ locale }: { locale: Locale }) {
         </div>
         <div className="flex flex-wrap gap-x-4">
           {webServices.map((w) => (
-            <a key={w.slug} href={`${w.url}/${locale}/`} className={link}>
+            <a key={w.slug} href={webHref(w, locale)} className={link}>
               {w.name[locale]}
             </a>
           ))}

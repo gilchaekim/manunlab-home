@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import "../globals.css";
-import { isLocale, locales, site } from "@/lib/site";
+import { htmlLang, isLocale, locales, site } from "@/lib/site";
 import { t } from "@/lib/i18n";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -31,7 +31,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   const d = t(locale);
   const ga = gaInlineScript();
   return (
-    <html lang={locale} suppressHydrationWarning>
+    <html lang={htmlLang[locale]} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         {ga && <script dangerouslySetInnerHTML={{ __html: ga }} />}
