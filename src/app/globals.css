@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-subtle: var(--subtle);
+  --color-accent: var(--accent);
+
+  /* shadcn/ui 토큰 */
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-card: var(--card);
+  --color-card-foreground: var(--fg);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--fg);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-fg);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-fg);
+  --color-muted-foreground: var(--muted);
+  --color-soft: var(--subtle);
+  --color-highlight: var(--highlight);
+  --color-highlight-foreground: var(--highlight-fg);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-border: var(--line);
+  --color-input: var(--input);
+  --color-ring: var(--primary);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --font-sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+}
+
+/* 색은 Stitch "UI Components" 시안 기준: 인디고 바이올렛 + 피치 파스텔 */
+:root {
+  --bg: #fbf8fd;
+  --fg: #1c1a24;
+  --muted: #6b6779;
+  --line: #e9e4f0;
+  --subtle: #f1eef6;
+  --accent: #5a50cc;
+  --card: #ffffff;
+  --primary: #5a50cc;
+  --primary-fg: #ffffff;
+  --secondary: #fadccf;
+  --secondary-fg: #7a3618;
+  --highlight: #ece8fb;
+  --highlight-fg: #3a2f8f;
+  --destructive: #b0364c;
+  --success: #2f8f63;
+  --warning: #b85c1c;
+  --input: #ddd7e8;
+  --radius: 0.75rem;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0e0d12;
+  --fg: #ece9f3;
+  --muted: #a29eb0;
+  --line: #2a2733;
+  --subtle: #1b1a21;
+  --accent: #a99ff7;
+  --card: #16151b;
+  --primary: #6a5fe0;
+  --primary-fg: #ffffff;
+  --secondary: #4a230f;
+  --secondary-fg: #f8c3a6;
+  --highlight: #24213a;
+  --highlight-fg: #ddd8ff;
+  --destructive: #e0607a;
+  --success: #4cc38a;
+  --warning: #f0a04b;
+  --input: #34303f;
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* 앱 카드 파스텔 색. 글자 대비 4.5:1 이상 */
+.tone-violet { --tone-bg: #ece8fb; --tone-fg: #3a2f8f; }
+.tone-peach { --tone-bg: #fde3d6; --tone-fg: #7a3618; }
+.tone-mint { --tone-bg: #d9f3e6; --tone-fg: #1d5c40; }
+.tone-sky { --tone-bg: #dcecfb; --tone-fg: #1f4f7a; }
+.tone-rose { --tone-bg: #fbdfe8; --tone-fg: #7f2346; }
+.tone-lemon { --tone-bg: #fbf1c9; --tone-fg: #6b5210; }
+.dark .tone-violet { --tone-bg: #24213a; --tone-fg: #ddd8ff; }
+.dark .tone-peach { --tone-bg: #3a2216; --tone-fg: #f8c3a6; }
+.dark .tone-mint { --tone-bg: #16322a; --tone-fg: #a8e6c8; }
+.dark .tone-sky { --tone-bg: #172a3d; --tone-fg: #b5d6f5; }
+.dark .tone-rose { --tone-bg: #3a1a27; --tone-fg: #f5b8cd; }
+.dark .tone-lemon { --tone-bg: #35300f; --tone-fg: #f0dc8c; }
