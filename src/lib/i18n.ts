@@ -77,7 +77,7 @@ const ko: Dict = {
   toggleTheme: "다크 모드 전환",
   skip: "본문으로 건너뛰기",
   pv: {
-    date: "시행일: 2026년 12월 12일",
+    date: "시행일: 2026년 12월 14일",
     intro: "Manun Lab 소개 사이트(manunlab.com)는 방문자의 개인정보를 아래와 같이 처리합니다. 각 앱과 블로그·생활 도구·Korea Days는 따로 개인정보처리방침을 둡니다.",
     collectH: "수집하는 정보",
     collect: [
@@ -88,7 +88,7 @@ const ko: Dict = {
     cf: "Cloudflare Web Analytics: 쿠키를 쓰지 않고 페이지별 방문 수 같은 합계만 봅니다.",
     gaPre: "Google Analytics 4: 본 페이지, 머문 시간, 들어온 경로, 대략적인 지역, 기기와 브라우저 종류를 쿠키(_ga, _ga_*)로 수집합니다. Google 서버(국외 포함)에서 처리되고 최대 14개월 보관합니다. 원하지 않으면 ",
     gaLink: "Google 애널리틱스 차단 부가기능",
-    gaPost: "을 쓰거나 브라우저에서 쿠키를 거부하면 됩니다.",
+    gaPost: "을 쓰거나 브라우저에서 쿠키를 거부하면 됩니다. 어떤 버튼과 링크를 눌러 어느 페이지로 옮겨 갔는지(버튼 글자, 사이트 안 링크 경로, 바깥 링크의 도메인, 화면 위치)도 기록합니다. 버튼 글자 속 숫자는 가리고, 입력한 값은 보내지 않습니다.",
     eea: "유럽 경제 지역, 영국, 스위스 방문자에게는 동의 전까지 통계 쿠키를 저장하지 않습니다.",
     cookiesH: "쿠키와 저장소",
     cookies: "통계 쿠키 외에는 쿠키를 쓰지 않습니다. 다크 모드 설정은 브라우저 저장소(localStorage)에 저장됩니다.",
@@ -126,7 +126,7 @@ const en: Dict = {
   toggleTheme: "Toggle dark mode",
   skip: "Skip to content",
   pv: {
-    date: "Effective: December 12, 2026",
+    date: "Effective: December 14, 2026",
     intro: "This policy covers the Manun Lab company site (manunlab.com). Each app, as well as the Blog, Everyday Tools and Korea Days, has its own privacy policy.",
     collectH: "Information we collect",
     collect: [
@@ -137,7 +137,7 @@ const en: Dict = {
     cf: "Cloudflare Web Analytics: cookie-free, aggregate page counts only.",
     gaPre: "Google Analytics 4: collects pages viewed, time on page, referrer, approximate location, and device and browser type using cookies (_ga, _ga_*). Data is processed on Google servers (including outside Korea) and kept for up to 14 months. To opt out, install the ",
     gaLink: "Google Analytics opt-out add-on",
-    gaPost: " or block cookies in your browser.",
+    gaPost: " or block cookies in your browser. We also record which buttons and links you press and where they lead (button label, link path on this site or the other site's domain, and the part of the page). Digits in labels are masked, and nothing you type is sent.",
     eea: "Visitors from the EEA, the UK and Switzerland get no analytics cookies until they consent.",
     cookiesH: "Cookies and storage",
     cookies: "Apart from analytics cookies we use none. Your dark mode choice is saved in browser storage (localStorage).",
@@ -175,7 +175,7 @@ const ja: Dict = {
   toggleTheme: "ダークモード切り替え",
   skip: "本文へスキップ",
   pv: {
-    date: "施行日：2026年12月12日",
+    date: "施行日：2026年12月14日",
     intro: "このポリシーはManun Lab紹介サイト（manunlab.com）に適用されます。各アプリとブログ・生活ツール・Korea Daysには、それぞれ別のプライバシーポリシーがあります。",
     collectH: "収集する情報",
     collect: [
@@ -186,7 +186,7 @@ const ja: Dict = {
     cf: "Cloudflare Web Analytics：Cookieを使わず、ページごとの訪問数などの合計だけを見ます。",
     gaPre: "Google Analytics 4：閲覧ページ、滞在時間、参照元、おおよその地域、端末とブラウザの種類をCookie（_ga、_ga_*）で収集します。Googleのサーバー（国外を含む）で処理され、最長14か月保存されます。望まない場合は、",
     gaLink: "Googleアナリティクス オプトアウト アドオン",
-    gaPost: "を使うか、ブラウザでCookieを拒否してください。",
+    gaPost: "を使うか、ブラウザでCookieを拒否してください。どのボタンやリンクを押してどのページに移動したか（ボタンの文字、サイト内リンクのパス、外部リンクのドメイン、画面上の位置）も記録します。ボタンの文字に含まれる数字は伏せ、入力した内容は送信しません。",
     eea: "欧州経済領域、英国、スイスからの訪問者には、同意するまで統計用Cookieを保存しません。",
     cookiesH: "Cookieとストレージ",
     cookies: "統計用Cookie以外のCookieは使いません。ダークモードの設定はブラウザのストレージ（localStorage）に保存されます。",
@@ -224,7 +224,7 @@ const es: Dict = {
   toggleTheme: "Cambiar modo oscuro",
   skip: "Saltar al contenido",
   pv: {
-    date: "En vigor: 12 de diciembre de 2026",
+    date: "En vigor: 14 de diciembre de 2026",
     intro: "Esta política se aplica al sitio de Manun Lab (manunlab.com). Cada app, así como el Blog, las Herramientas y Korea Days, tiene su propia política de privacidad.",
     collectH: "Información que recopilamos",
     collect: [
@@ -235,7 +235,7 @@ const es: Dict = {
     cf: "Cloudflare Web Analytics: sin cookies, solo recuentos totales de páginas.",
     gaPre: "Google Analytics 4: recopila las páginas vistas, el tiempo en la página, la procedencia, la ubicación aproximada y el tipo de dispositivo y navegador mediante cookies (_ga, _ga_*). Los datos se procesan en servidores de Google (también fuera de Corea) y se conservan hasta 14 meses. Si no lo deseas, instala el ",
     gaLink: "complemento de inhabilitación de Google Analytics",
-    gaPost: " o bloquea las cookies en tu navegador.",
+    gaPost: " o bloquea las cookies en tu navegador. También registramos qué botones y enlaces pulsas y adónde llevan (texto del botón, ruta del enlace dentro del sitio o dominio del sitio externo, y zona de la página). Los números de los textos se ocultan y nada de lo que escribes se envía.",
     eea: "A los visitantes del EEE, el Reino Unido y Suiza no se les instalan cookies de estadística hasta que dan su consentimiento.",
     cookiesH: "Cookies y almacenamiento",
     cookies: "Aparte de las cookies de estadística, no usamos ninguna. Tu preferencia de modo oscuro se guarda en el almacenamiento del navegador (localStorage).",
@@ -273,7 +273,7 @@ const de: Dict = {
   toggleTheme: "Dunkelmodus umschalten",
   skip: "Zum Inhalt springen",
   pv: {
-    date: "Gültig ab: 12. Dezember 2026",
+    date: "Gültig ab: 14. Dezember 2026",
     intro: "Diese Erklärung gilt für die Website von Manun Lab (manunlab.com). Jede App sowie Blog, Alltagstools und Korea Days haben eine eigene Datenschutzerklärung.",
     collectH: "Welche Daten wir erheben",
     collect: [
@@ -284,7 +284,7 @@ const de: Dict = {
     cf: "Cloudflare Web Analytics: ohne Cookies, nur zusammengefasste Seitenaufrufe.",
     gaPre: "Google Analytics 4: erfasst mit Cookies (_ga, _ga_*) aufgerufene Seiten, Verweildauer, Herkunft, ungefähren Standort sowie Geräte- und Browsertyp. Die Daten werden auf Servern von Google (auch außerhalb Koreas) verarbeitet und bis zu 14 Monate gespeichert. Wenn du das nicht möchtest, installiere das ",
     gaLink: "Browser-Add-on zur Deaktivierung von Google Analytics",
-    gaPost: " oder blockiere Cookies in deinem Browser.",
+    gaPost: " oder blockiere Cookies in deinem Browser. Außerdem erfassen wir, welche Schaltflächen und Links du anklickst und wohin sie führen (Beschriftung, Linkpfad auf dieser Website bzw. Domain der fremden Website, Bereich der Seite). Ziffern in Beschriftungen werden verdeckt, und nichts, was du eingibst, wird gesendet.",
     eea: "Besuchern aus dem EWR, dem Vereinigten Königreich und der Schweiz setzen wir erst nach ihrer Einwilligung Statistik-Cookies.",
     cookiesH: "Cookies und Speicher",
     cookies: "Außer Statistik-Cookies verwenden wir keine Cookies. Deine Dunkelmodus-Einstellung wird im Browserspeicher (localStorage) abgelegt.",
@@ -322,7 +322,7 @@ const ptBr: Dict = {
   toggleTheme: "Alternar modo escuro",
   skip: "Pular para o conteúdo",
   pv: {
-    date: "Vigente a partir de: 12 de dezembro de 2026",
+    date: "Vigente a partir de: 14 de dezembro de 2026",
     intro: "Esta política vale para o site da Manun Lab (manunlab.com). Cada app, assim como o Blog, as Ferramentas e o Korea Days, tem sua própria política de privacidade.",
     collectH: "Informações que coletamos",
     collect: [
@@ -333,7 +333,7 @@ const ptBr: Dict = {
     cf: "Cloudflare Web Analytics: sem cookies, apenas contagens totais de páginas.",
     gaPre: "Google Analytics 4: coleta páginas vistas, tempo na página, origem do acesso, localização aproximada e tipo de aparelho e navegador por meio de cookies (_ga, _ga_*). Os dados são processados em servidores do Google (inclusive fora da Coreia) e guardados por até 14 meses. Se não quiser, instale o ",
     gaLink: "complemento de desativação do Google Analytics",
-    gaPost: " ou bloqueie cookies no navegador.",
+    gaPost: " ou bloqueie cookies no navegador. Também registramos quais botões e links você toca e para onde levam (texto do botão, caminho do link no site ou domínio do site externo, e área da página). Os números nos textos são ocultados e nada do que você digita é enviado.",
     eea: "Visitantes do EEE, do Reino Unido e da Suíça não recebem cookies de estatística até darem consentimento.",
     cookiesH: "Cookies e armazenamento",
     cookies: "Além dos cookies de estatística, não usamos nenhum. Sua escolha de modo escuro fica salva no armazenamento do navegador (localStorage).",
@@ -371,7 +371,7 @@ const id: Dict = {
   toggleTheme: "Ganti mode gelap",
   skip: "Lewati ke konten",
   pv: {
-    date: "Berlaku sejak: 12 Desember 2026",
+    date: "Berlaku sejak: 14 Desember 2026",
     intro: "Kebijakan ini berlaku untuk situs Manun Lab (manunlab.com). Setiap aplikasi, juga Blog, Alat Harian, dan Korea Days, memiliki kebijakan privasinya sendiri.",
     collectH: "Informasi yang kami kumpulkan",
     collect: [
@@ -382,7 +382,7 @@ const id: Dict = {
     cf: "Cloudflare Web Analytics: tanpa cookie, hanya jumlah total kunjungan per halaman.",
     gaPre: "Google Analytics 4: mengumpulkan halaman yang dilihat, lama kunjungan, sumber rujukan, perkiraan lokasi, serta jenis perangkat dan browser melalui cookie (_ga, _ga_*). Data diproses di server Google (termasuk di luar Korea) dan disimpan hingga 14 bulan. Jika tidak ingin, pasang ",
     gaLink: "add-on penonaktifan Google Analytics",
-    gaPost: " atau blokir cookie di browser Anda.",
+    gaPost: " atau blokir cookie di browser Anda. Kami juga mencatat tombol dan tautan mana yang Anda tekan dan ke mana tujuannya (teks tombol, jalur tautan di situs ini atau domain situs luar, dan bagian halaman). Angka pada teks disamarkan, dan apa pun yang Anda ketik tidak dikirim.",
     eea: "Pengunjung dari EEA, Inggris, dan Swiss tidak diberi cookie statistik sebelum memberikan persetujuan.",
     cookiesH: "Cookie dan penyimpanan",
     cookies: "Selain cookie statistik, kami tidak memakai cookie lain. Pilihan mode gelap disimpan di penyimpanan browser (localStorage).",
@@ -420,7 +420,7 @@ const fr: Dict = {
   toggleTheme: "Basculer le mode sombre",
   skip: "Aller au contenu",
   pv: {
-    date: "En vigueur le 12 décembre 2026",
+    date: "En vigueur le 14 décembre 2026",
     intro: "Cette politique s’applique au site de Manun Lab (manunlab.com). Chaque appli, ainsi que le Blog, les Outils pratiques et Korea Days, a sa propre politique de confidentialité.",
     collectH: "Informations collectées",
     collect: [
@@ -431,7 +431,7 @@ const fr: Dict = {
     cf: "Cloudflare Web Analytics : sans cookie, uniquement des totaux de pages vues.",
     gaPre: "Google Analytics 4 : collecte, au moyen de cookies (_ga, _ga_*), les pages vues, le temps passé, la provenance, la localisation approximative ainsi que le type d’appareil et de navigateur. Les données sont traitées sur les serveurs de Google (y compris hors de Corée) et conservées jusqu’à 14 mois. Pour vous y opposer, installez le ",
     gaLink: "module de désactivation de Google Analytics",
-    gaPost: " ou bloquez les cookies dans votre navigateur.",
+    gaPost: " ou bloquez les cookies dans votre navigateur. Nous enregistrons aussi les boutons et liens sur lesquels vous appuyez et leur destination (texte du bouton, chemin du lien sur ce site ou domaine du site externe, zone de la page). Les chiffres des libellés sont masqués et rien de ce que vous tapez n'est envoyé.",
     eea: "Pour les visiteurs de l’EEE, du Royaume-Uni et de Suisse, aucun cookie de statistiques n’est déposé avant leur consentement.",
     cookiesH: "Cookies et stockage",
     cookies: "Hormis les cookies de statistiques, nous n’en utilisons aucun. Votre choix de mode sombre est enregistré dans le stockage du navigateur (localStorage).",
@@ -469,7 +469,7 @@ const vi: Dict = {
   toggleTheme: "Bật/tắt chế độ tối",
   skip: "Chuyển đến nội dung",
   pv: {
-    date: "Có hiệu lực từ: 12/12/2026",
+    date: "Có hiệu lực từ: 14/12/2026",
     intro: "Chính sách này áp dụng cho trang giới thiệu Manun Lab (manunlab.com). Mỗi ứng dụng, cũng như Blog, Công cụ tiện ích và Korea Days, đều có chính sách quyền riêng tư riêng.",
     collectH: "Thông tin chúng tôi thu thập",
     collect: [
@@ -480,7 +480,7 @@ const vi: Dict = {
     cf: "Cloudflare Web Analytics: không dùng cookie, chỉ xem tổng lượt xem theo trang.",
     gaPre: "Google Analytics 4: thu thập trang đã xem, thời gian xem, nguồn truy cập, khu vực gần đúng, loại thiết bị và trình duyệt bằng cookie (_ga, _ga_*). Dữ liệu được xử lý trên máy chủ của Google (kể cả ngoài Hàn Quốc) và lưu tối đa 14 tháng. Nếu không muốn, hãy cài ",
     gaLink: "tiện ích chặn Google Analytics",
-    gaPost: " hoặc chặn cookie trong trình duyệt.",
+    gaPost: " hoặc chặn cookie trong trình duyệt. Chúng tôi cũng ghi lại bạn bấm nút và liên kết nào và chúng dẫn tới đâu (chữ trên nút, đường dẫn trong trang hoặc tên miền của trang bên ngoài, vị trí trên trang). Chữ số trong nhãn được che đi, và nội dung bạn nhập không được gửi.",
     eea: "Khách truy cập từ EEA, Vương quốc Anh và Thụy Sĩ sẽ không bị lưu cookie thống kê cho đến khi đồng ý.",
     cookiesH: "Cookie và bộ nhớ",
     cookies: "Ngoài cookie thống kê, chúng tôi không dùng cookie nào khác. Lựa chọn chế độ tối được lưu trong bộ nhớ trình duyệt (localStorage).",
@@ -518,7 +518,7 @@ const zhTw: Dict = {
   toggleTheme: "切換深色模式",
   skip: "跳到主要內容",
   pv: {
-    date: "生效日期：2026 年 12 月 12 日",
+    date: "生效日期：2026 年 12 月 14 日",
     intro: "本政策適用於 Manun Lab 介紹網站（manunlab.com）。各 App 以及部落格、生活工具、Korea Days 另有各自的隱私權政策。",
     collectH: "我們蒐集的資訊",
     collect: [
@@ -529,7 +529,7 @@ const zhTw: Dict = {
     cf: "Cloudflare Web Analytics：不使用 Cookie，只看各頁造訪次數等總計。",
     gaPre: "Google Analytics 4：透過 Cookie（_ga、_ga_*）蒐集瀏覽的頁面、停留時間、來源、大致地區、裝置與瀏覽器類型。資料在 Google 伺服器（包含韓國境外）處理，最長保存 14 個月。如不希望被蒐集，可安裝",
     gaLink: "Google Analytics 停用瀏覽器外掛程式",
-    gaPost: "，或在瀏覽器中拒絕 Cookie。",
+    gaPost: "，或在瀏覽器中拒絕 Cookie。我們也會記錄你按了哪些按鈕和連結、前往哪裡（按鈕文字、站內連結路徑或外部網站網域、在頁面上的位置）。按鈕文字中的數字會被遮蔽，你輸入的內容不會傳送。",
     eea: "來自歐洲經濟區、英國與瑞士的訪客，在同意之前不會儲存統計 Cookie。",
     cookiesH: "Cookie 與儲存空間",
     cookies: "除了統計 Cookie 之外不使用其他 Cookie。深色模式設定儲存在瀏覽器儲存空間（localStorage）。",
