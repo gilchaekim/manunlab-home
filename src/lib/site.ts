@@ -8,7 +8,8 @@ export function isLocale(value: string): value is Locale {
 export const site = {
   name: "Manun Lab",
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://manunlab.com").replace(/\/$/, ""),
-  adsenseClient: process.env.NEXT_PUBLIC_ADSENSE_CLIENT ?? "", // 예: ca-pub-1234567890123456
+  // 애드센스 게시자 ID (공개 값, 페이지 HTML에 그대로 나감). 환경변수로 바꿀 수 있다.
+  adsenseClient: process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-3658590308750628",
   contactEmail: "contact@manunlab.com",
 };
 

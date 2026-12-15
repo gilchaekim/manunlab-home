@@ -2,7 +2,7 @@ import { site } from "@/lib/site";
 
 export const dynamic = "force-static";
 
-/** 애드센스 승인 후 NEXT_PUBLIC_ADSENSE_CLIENT(ca-pub-…)를 설정하면 자동으로 채워진다. */
+/** 게시자 ID는 site.adsenseClient(src/lib/site.ts). */
 export function GET() {
   const pub = site.adsenseClient.replace(/^ca-/, "");
   const head = pub ? `google.com, ${pub}, DIRECT, f08c47fec0942fa0\n` : "# AdSense publisher ID not configured yet\n";
