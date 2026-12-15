@@ -35,6 +35,10 @@ export default async function LocaleLayout({ children, params }: { children: Rea
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         {ga && <script dangerouslySetInnerHTML={{ __html: ga }} />}
+        {site.adsenseClient && <meta name="google-adsense-account" content={site.adsenseClient} />}
+        {site.adsenseClient && (
+          <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`} crossOrigin="anonymous" />
+        )}
       </head>
       <body className="flex min-h-screen flex-col">
         <a href="#main" className="sr-only rounded-lg bg-primary px-4 py-3 font-semibold text-primary-foreground focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50">

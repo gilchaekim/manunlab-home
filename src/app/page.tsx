@@ -15,6 +15,10 @@ export default function RootPage() {
           <link key={l} rel="alternate" hrefLang={htmlLang[l]} href={`${site.url}/${l}/`} />
         ))}
         <link rel="alternate" hrefLang="x-default" href={`${site.url}/en/`} />
+        {site.adsenseClient && <meta name="google-adsense-account" content={site.adsenseClient} />}
+        {site.adsenseClient && (
+          <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`} crossOrigin="anonymous" />
+        )}
         <script dangerouslySetInnerHTML={{ __html: redirectScript }} />
         <noscript>
           <meta httpEquiv="refresh" content="0; url=/en/" />
