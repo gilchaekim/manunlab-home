@@ -10,3 +10,7 @@ Next.js 정적 export + Tailwind 4. Cloudflare Pages에 `npm run build` → `out
 ## MCP Registry 도메인 증명
 
 `public/.well-known/mcp-registry-auth`는 공식 MCP Registry가 `com.manunlab/*` 이름(tools·korea MCP 서버)을 이 도메인 소유자가 올리는지 확인하는 공개키 파일이다. 리다이렉트 없이 200으로, 봇 차단 없이 응답해야 한다. 키를 바꾸면 이 파일도 같이 바꾼다.
+
+## 앱 약관·처리방침 사본 (`public/policies/`)
+
+`public/policies/manun/`은 만운 앱의 이용약관·처리방침 등을 `www.manunlab.com/policies/manun/`에서도 열리게 한 사본이다. 구글 로그인 브랜딩 확인은 처리방침이 서치 콘솔에서 소유 확인된 도메인(manunlab.com)에 있어야 해서 둔다. 원본은 `gilchaekim/app-policies`의 `manun/`이고, 원본을 고치면 이 폴더에도 같은 파일을 그대로 복사한다.
